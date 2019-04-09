@@ -1,1 +1,66 @@
 # Methods
+
+## class NotPi(self, scale=16, init_pygame=True)
+
+### clear(self, *args)
+Clears the LED matrix with a single colour, default is black / off
+e.g. 
+```python
+ap.clear()
+```
+or
+```python
+ap.clear(r, g, b)
+```
+or
+```python
+colour = (r, g, b)
+ap.clear(colour)
+```
+
+### show_message(self, text_string, scroll_speed=.1, text_colour=[255, 255, 255], back_colour=[0, 0, 0])
+Prints a string of text to the terminal. This is a simple replacement for sense-hat's implementation which scrolls a string of text across the LED matrix using the specified speed and colours
+
+### show_letter(self, s, text_colour=[255, 255, 255], back_colour=[0, 0, 0])
+Prints a single text character to the terminal. This is a simple replacement for sense-hat's implementation which displays a single text character on the LED matrix using the specified colours
+
+### set_pixels(self, pixels)
+Accepts a list containing 64 smaller lists of `[R,G,B]` pixels and updates the LED matrix. R,G,B elements must intergers between 0 and 255
+
+### get_pixels(self)
+Returns a list containing 64 smaller lists of `[R,G,B]` pixels representing what is currently displayed on the LED matrix
+
+### set_rotation(self, r=0, redraw=True)
+Does nothing except update the screen. The sense-hat implementation sets the LED matrix rotation for viewing, adjust if the Pi is upside down or sideways. 0 is with the Pi HDMI port facing downwards
+
+### set_pixel(self, x, y, *args)
+Updates the single `[R,G,B]` pixel specified by x and y on the LED matrix
+
+Top left = 0,0 Bottom right = 7,7
+e.g. 
+
+```python
+ap.set_pixel(x, y, r, g, b)
+```
+
+or
+
+```python
+pixel = (r, g, b)
+ap.set_pixel(x, y, pixel)
+```
+
+### get_pixel(self, x, y)
+Returns a list of `[R,G,B]` representing the pixel specified by x and y on the LED matrix. Top left = 0,0 Bottom right = 7,7
+
+### load_image(self, file_path, redraw=True)
+Accepts a path to an 8 x 8 image file and updates the LED matrix with the image
+
+### flip_v(self, redraw=True)
+Flips the image on the canvas vertically
+
+### flip_h(self, redraw=True)
+Flips the image on the canvas horizontally
+
+### update(self)
+Updates the NotPi screen according to the state of `self.pixels`
