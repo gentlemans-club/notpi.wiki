@@ -3,40 +3,43 @@
 * Tutorial for Mac
 
 ## For Windows
-### 1. Check if it is already installed
-To see which Python version you have installed, go to Command window and run:
+### 1. Check your current Python version
+Go to Command window and run:
 
 `python -V`
 
-### 2. Install Python 3
-If you do not have Python 3 already installed, run the following script on your Terminal:
+This will return your current version of Python. If you do not have Python 3 already installed, click on [this](https://www.python.org/downloads/windows/) link and install the latest version.
 
-`kode lol`
+### 2. Clone the repository
+
+`git clone https://github.com/gentlemans-club/notpi.git`
 
 ### 3. After cloning, run:
-To clone a github repository, 
 
 `pip install .`
+
+This command will install pygame for your device, which is necessary for notpi. It is a library for creating applications and games.
 
 ## For Mac
 ### 1. Check if it is already installed
-To see which Python version you have installed, go to Terminal and run:
+To see your current Python version, go to Terminal and run:
 
 `python -V`
 
-### 2. Install Python 3
-If you do not have Python 3 already installed, do the following:
+This will return your current version of Python. If you do not have Python 3 already installed, do the following:
 
-1. Install [Homebrew](http://brew.sh/)
-2. Install Python 3 using Terminal
+####  1.1 Install Homebrew
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+####  1.2 Install Python 3 using Terminal
 
 `brew install python3`
 
-3. Install pygame using `pip`
+### 2. Clone the repository
 
-`kode lol`
+`git clone https://github.com/gentlemans-club/notpi.git`
 
 ### 3. After cloning, run:
-To clone a github repository, kløaskdlads
 
-`pip install .`
+`pip3 install .`
+
+This command will install pygame for your device, which is necessary for notpi. It is a library for creating applications and games.
