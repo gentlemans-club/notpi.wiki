@@ -1,6 +1,8 @@
-##After cloning, run:
-###For Windows
+## After cloning, run:
+### For Windows
 
 `pip install .`
 
-###For Mac
+### For Mac
+
+`pip3 install .`
