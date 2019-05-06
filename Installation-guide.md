@@ -1,4 +1,3 @@
-# Installation guide for notpi
 * [Tutorial for Windows](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-windows)
 * [Tutorial for Mac](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-mac)
 
