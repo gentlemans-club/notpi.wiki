@@ -1,16 +1,16 @@
 # Methods
 
-- [clear](https://github.com/gentlemans-club/notpi/wiki/API-Reference#clearself-args) - Clears the LED matrix with a single colour, default is black / off
-- [show_message](https://github.com/gentlemans-club/notpi/wiki/API-Reference#show_messageself-text_string-scroll_speed1-text_colour255-255-255-back_colour0-0-0) - Prints a string of text to the terminal
-- [show_letter](https://github.com/gentlemans-club/notpi/wiki/API-Reference#show_letterself-s-text_colour255-255-255-back_colour0-0-0) - Prints a single text character to the terminal
-- [set_pixels](https://github.com/gentlemans-club/notpi/wiki/API-Reference#set_pixelsself-pixels) - Accepts a list containing 64 smaller lists of `[R,G,B]` pixels and updates the LED matrix
-- [get_pixels](https://github.com/gentlemans-club/notpi/wiki/API-Reference#get_pixelsself) - Returns a list containing 64 smaller lists of `[R,G,B]` pixels representing what is currently displayed on the LED matrix
-- [set_rotation](https://github.com/gentlemans-club/notpi/wiki/API-Reference#set_rotationself-r0-redrawtrue) - Does nothing except update the screen
-- [set_pixel](https://github.com/gentlemans-club/notpi/wiki/API-Reference#set_pixelself-x-y-args) - Updates the single `[R,G,B]` pixel specified by x and y on the LED matrix
-- [get_pixel](https://github.com/gentlemans-club/notpi/wiki/API-Reference#get_pixelself-x-y) - Returns a list of `[R,G,B]` representing the pixel specified by x and y on the LED matrix
-- [load_image](https://github.com/gentlemans-club/notpi/wiki/API-Reference#load_imageself-file_path-redrawtrue) - Accepts a path to an 8 x 8 image file and updates the LED matrix with the image 
-- [flip_v](https://github.com/gentlemans-club/notpi/wiki/API-Reference#flip_vself-redrawtrue) - Flips the image on the canvas vertically
-- [flip_h](https://github.com/gentlemans-club/notpi/wiki/API-Reference#flip_hself-redrawtrue) - Flips the image on the canvas horizontally
+- [clear](#clearself-args) - Clears the LED matrix with a single colour, default is black / off
+- [show_message](#show_messageself-text_string-scroll_speed1-text_colour255-255-255-back_colour0-0-0) - Prints a string of text to the terminal
+- [show_letter](#show_letterself-s-text_colour255-255-255-back_colour0-0-0) - Prints a single text character to the terminal
+- [set_pixels](#set_pixelsself-pixels) - Accepts a list containing 64 smaller lists of `[R,G,B]` pixels and updates the LED matrix
+- [get_pixels](#get_pixelsself) - Returns a list containing 64 smaller lists of `[R,G,B]` pixels representing what is currently displayed on the LED matrix
+- [set_rotation](#set_rotationself-r0-redrawtrue) - Does nothing except update the screen
+- [set_pixel](#set_pixelself-x-y-args) - Updates the single `[R,G,B]` pixel specified by x and y on the LED matrix
+- [get_pixel](#get_pixelself-x-y) - Returns a list of `[R,G,B]` representing the pixel specified by x and y on the LED matrix
+- [load_image](#load_imageself-file_path-redrawtrue) - Accepts a path to an 8 x 8 image file and updates the LED matrix with the image 
+- [flip_v](#flip_vself-redrawtrue) - Flips the image on the canvas vertically
+- [flip_h](#flip_hself-redrawtrue) - Flips the image on the canvas horizontally
 - [update](#updateself) - Updates the NotPi screen according to the state of `self.pixels`
 
 _______________________________________________________________________________
