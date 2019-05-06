@@ -1,5 +1,5 @@
-* [Tutorial for Windows](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-windows)
-* [Tutorial for Mac](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-mac)
+* [Tutorial for Windows](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#tutorial-for-windows)
+* [Tutorial for Mac](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#tutorial-for-mac)
 
 ## Tutorial for Windows
 ### 1. Check your current Python version
