@@ -14,3 +14,5 @@
 - [update](#updateself)
 
 # [Installation Guide](https://github.com/gentlemans-club/notpi/wiki/Installation-guide) 
+- [Toturial for Windows](#tutorial-for-windows)
+- [Toturial for Mac](#tutorial-for-mac)
