@@ -1,7 +1,7 @@
 * [Tutorial for Windows](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-windows)
 * [Tutorial for Mac](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-mac)
 
-## For Windows
+## Tutorial for Windows
 ### 1. Check your current Python version
 Go to Command window and run:
 
@@ -19,7 +19,7 @@ This will return your current version of Python. If you do not have Python 3 alr
 
 This command will install pygame for your device, which is necessary for notpi. It is a library for creating applications and games.
 
-## For Mac
+## Tutorial for Mac
 ### 1. Check if it is already installed
 To see your current Python version, go to Terminal and run:
 
