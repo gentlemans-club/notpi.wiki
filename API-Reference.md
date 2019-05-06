@@ -78,19 +78,47 @@ or
 pixel = (r, g, b)
 ap.set_pixel(x, y, pixel)
 ```
-
+| Parameter | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
 
 ### get_pixel(self, x, y)
 Returns a list of `[R,G,B]` representing the pixel specified by x and y on the LED matrix. Top left = 0,0 Bottom right = 7,7
 
+| Parameter | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
+
 ### load_image(self, file_path, redraw=True)
 Accepts a path to an 8 x 8 image file and updates the LED matrix with the image
+
+| Parameter | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
 
 ### flip_v(self, redraw=True)
 Flips the image on the canvas vertically
 
+| Parameter | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
+
 ### flip_h(self, redraw=True)
 Flips the image on the canvas horizontally
 
+| Parameter | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
+
 ### update(self)
 Updates the NotPi screen according to the state of `self.pixels`
+
+| Parameter | Description |
+| --- | --- |
+| `` |  |
+| `` |  |
