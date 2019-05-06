@@ -1,6 +1,6 @@
-# Home
+# [Home](https://github.com/gentlemans-club/notpi/wiki)
 
-# API Reference
+# [API Reference](https://github.com/gentlemans-club/notpi/wiki/API-Reference)
 - [clear](#clearself-args)
 - [show_message](#show_messageself-text_string-scroll_speed1-text_colour255-255-255-back_colour0-0-0)
 - [show_letter](#show_letterself-s-text_colour255-255-255-back_colour0-0-0)
@@ -11,4 +11,6 @@
 - [load_image](#load_imageself-file_path-redrawtrue)
 - [flip_v](#flip_vself-redrawtrue)
 - [flip_h](#flip_hself-redrawtrue)
-- [update](#updateself) 
+- [update](#updateself)
+
+# Installation Guide(https://github.com/gentlemans-club/notpi/wiki/Installation-guide) 
