@@ -1,6 +1,6 @@
 # Make sure your device supports Python 3.0 or newer
-* Tutorial for Windows
-* Tutorial for Mac
+* [Tutorial for Windows](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-windows)
+* [Tutorial for Mac](https://github.com/gentlemans-club/notpi/wiki/Installation-guide#for-mac)Tutorial for Mac
 
 ## For Windows
 ### 1. Check your current Python version
