@@ -13,4 +13,4 @@
 - [flip_h](#flip_hself-redrawtrue)
 - [update](#updateself)
 
-# Installation Guide(https://github.com/gentlemans-club/notpi/wiki/Installation-guide) 
+# [Installation Guide](https://github.com/gentlemans-club/notpi/wiki/Installation-guide) 
